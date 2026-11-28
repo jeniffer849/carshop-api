@@ -1,0 +1,1 @@
+Desenvolvimento de uma API REST para a Car Shop utilizando Java, Spring Boot, Spring Data JPA e banco de dados H2. O sistema realiza o gerenciamento de clientes, produtos e pedidos por meio de operações CRUD, seguindo a arquitetura MVC, com testes dos endpoints realizados no Postman.
